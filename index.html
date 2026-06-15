@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>我的观点</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="topbar" aria-label="页面导航">
+        <a class="brand" href="#home" aria-label="回到主页">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>我的观点</span>
+        </a>
+        <div class="top-actions">
+          <button class="nav-button is-active" type="button" data-view="home">主页</button>
+          <button class="nav-button" type="button" data-view="rf">基于父权制理论的女权主义分支</button>
+          <button class="nav-button" type="button" data-view="bt">性别分离主义与12bt</button>
+          <button class="nav-button" type="button" data-view="lf">lf立场与切割</button>
+          <button class="nav-button" type="button" data-view="laozu">姥组事务</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view is-visible" data-view-panel="home">
+        <div class="home-grid" aria-label="分区入口">
+          <button class="entry-card" type="button" data-view="rf">
+            <span class="entry-number">01</span>
+            <span class="entry-title">基于父权制理论的女权主义分支</span>
+          </button>
+          <button class="entry-card" type="button" data-view="bt">
+            <span class="entry-number">02</span>
+            <span class="entry-title">性别分离主义与12bt</span>
+          </button>
+          <button class="entry-card" type="button" data-view="lf">
+            <span class="entry-number">03</span>
+            <span class="entry-title">lf立场与切割</span>
+          </button>
+          <button class="entry-card" type="button" data-view="laozu">
+            <span class="entry-number">04</span>
+            <span class="entry-title">姥组事务</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="view" data-view-panel="rf">
+        <div class="section-head">
+          <button class="back-button" type="button" data-view="home">返回主页</button>
+          <h1>基于父权制理论的女权主义分支</h1>
+        </div>
+        <div class="image-stack" id="rfImages" aria-label="基于父权制理论的女权主义分支图片"></div>
+      </section>
+
+      <section class="view" data-view-panel="bt">
+        <div class="section-head">
+          <button class="back-button" type="button" data-view="home">返回主页</button>
+          <h1>性别分离主义与12bt</h1>
+        </div>
+        <div class="image-stack" id="btImages" aria-label="性别分离主义与12bt图片"></div>
+      </section>
+
+      <section class="view" data-view-panel="lf">
+        <div class="section-head">
+          <button class="back-button" type="button" data-view="home">返回主页</button>
+          <h1>lf立场与切割</h1>
+        </div>
+        <div class="image-stack" id="lfImages" aria-label="lf立场与切割图片"></div>
+      </section>
+
+      <section class="view" data-view-panel="laozu">
+        <div class="section-head">
+          <button class="back-button" type="button" data-view="home">返回主页</button>
+          <h1>姥组事务</h1>
+        </div>
+        <div class="image-stack" id="laozuImages" aria-label="姥组事务图片"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
